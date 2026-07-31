@@ -12,7 +12,7 @@ authors:
     given-names: "Ivaylo"
 version: 1.0.0
 date-released: 2026-07-30
-repository-code: "https://github.com/xys004/rectified-momentum-channels"
+repository-code: "https://github.com/AstrumDrive/rectified-momentum-channels"
 license: MIT
 keywords:
   - Marangoni flow
