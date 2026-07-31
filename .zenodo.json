@@ -1,0 +1,28 @@
+{
+  "title": "Numerical Code for Rectified Momentum Channels",
+  "description": "Reduced numerical calculations supporting the manuscript Covariance-Driven Momentum Rectification at Liquid-Vapor Interfaces Near Wetting Transitions.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Bolívar, Nelson",
+      "affiliation": "Astrum Drive Technologies; Universidad Central de Venezuela"
+    },
+    {
+      "name": "Abellán, Gabriel",
+      "affiliation": "Astrum Drive Technologies; Universidad Central de Venezuela"
+    },
+    {
+      "name": "Vasilev, Ivaylo",
+      "affiliation": "Astrum Drive Technologies"
+    }
+  ],
+  "keywords": [
+    "Marangoni flow",
+    "wetting transitions",
+    "nonequilibrium transport",
+    "interfacial hydrodynamics",
+    "numerical reproducibility"
+  ]
+}

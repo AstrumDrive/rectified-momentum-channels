@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the software and the associated article."
+title: "Numerical Code for Rectified Momentum Channels"
+type: software
+authors:
+  - family-names: "Bolívar"
+    given-names: "Nelson"
+    email: "nelson.e.bolivar@ucv.ve"
+  - family-names: "Abellán"
+    given-names: "Gabriel"
+  - family-names: "Vasilev"
+    given-names: "Ivaylo"
+version: 1.0.0
+date-released: 2026-07-30
+repository-code: "https://github.com/xys004/rectified-momentum-channels"
+license: MIT
+keywords:
+  - Marangoni flow
+  - wetting transitions
+  - nonequilibrium transport
+  - interfacial hydrodynamics
+  - numerical reproducibility
+abstract: >-
+  Reduced phase-field, Brinkman-flow, stochastic spinodal, and chiral-pattern
+  calculations supporting the manuscript "Covariance-Driven Momentum
+  Rectification at Liquid-Vapor Interfaces Near Wetting Transitions."
+preferred-citation:
+  type: article
+  title: "Covariance-Driven Momentum Rectification at Liquid-Vapor Interfaces Near Wetting Transitions"
+  authors:
+    - family-names: "Bolívar"
+      given-names: "Nelson"
+    - family-names: "Abellán"
+      given-names: "Gabriel"
+    - family-names: "Vasilev"
+      given-names: "Ivaylo"
+  year: 2026

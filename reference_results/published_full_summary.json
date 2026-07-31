@@ -1,0 +1,36 @@
+{
+  "all_pass": true,
+  "experiment_1_drift_law": {
+    "r2": 1.0,
+    "max_abs_prediction_error": 4.235164736271502e-21,
+    "null_eps": 3.0572595439959903e-21,
+    "null_theta": 0.0,
+    "pass": true
+  },
+  "experiment_2_spinodal_peak": {
+    "peak_Delta": 0.04734252328996706,
+    "peak_gain_proxy": 0.06531836660215974,
+    "interior_peak": true,
+    "pass": true
+  },
+  "experiment_3_budget": {
+    "P_in": 1.70762359264151e-06,
+    "D_total": 1.7076235926415103e-06,
+    "budget_relative_residual": 2.480151219813119e-16,
+    "pass": true
+  },
+  "experiment_4_chiral_3d": {
+    "main_tan_theta": 0.24999999999999928,
+    "mirror_sign_reversal": true,
+    "mirror_z_sum_abs": 5.551115123125783e-16,
+    "balanced_null_abs_uz": 5.987618828678377e-17,
+    "one_d_null_abs_uz": 0.0,
+    "pass": true
+  },
+  "experiment_5_convergence": {
+    "finest_N": 256,
+    "finest_budget_residual": 2.480151219813119e-16,
+    "budget_residual_decay_factor": 14408614.69829101,
+    "pass": true
+  }
+}
