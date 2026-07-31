@@ -1,5 +1,7 @@
 # Rectified Momentum Channels
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21711829.svg)](https://doi.org/10.5281/zenodo.21711829)
+
 Minimal reproducibility code for:
 
 > **Covariance-Driven Momentum Rectification at Liquid-Vapor Interfaces
@@ -80,8 +82,15 @@ do not model a complete apparatus and do not claim a new microscopic force.
 
 ## Citation
 
-Please use the metadata in `CITATION.cff`. A versioned Zenodo DOI will be
-added to the citation metadata after the archival release is created.
+Please cite the archived release:
+
+> N. Bolívar, G. Abellán, and I. Vasilev, *Numerical Code for Rectified
+> Momentum Channels*, version 1.0.0, Zenodo (2026),
+> https://doi.org/10.5281/zenodo.21711829.
+
+Machine-readable metadata are provided in `CITATION.cff`. The concept DOI
+for all present and future versions is
+https://doi.org/10.5281/zenodo.21711828.
 
 ## License
 

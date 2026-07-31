@@ -12,6 +12,7 @@ authors:
     given-names: "Ivaylo"
 version: 1.0.0
 date-released: 2026-07-30
+doi: "10.5281/zenodo.21711829"
 repository-code: "https://github.com/AstrumDrive/rectified-momentum-channels"
 license: MIT
 keywords:
