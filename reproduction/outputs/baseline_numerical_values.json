@@ -1,0 +1,8 @@
+{
+  "ResponseCoefficient": "-0.6361000",
+  "DragCoefficient": "0.0726983",
+  "CoarseError": "1.091",
+  "FineError": "0.0675",
+  "FieldError": "0.00596",
+  "NoiseSlope": "1.333"
+}

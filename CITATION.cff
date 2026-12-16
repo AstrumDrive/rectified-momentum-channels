@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the software and the associated article."
-title: "Numerical Code for Rectified Momentum Channels"
+title: "Interfacial Rectification Near Wetting Transitions: Numerical Code and Data"
 type: software
 authors:
   - family-names: "Bolívar"
@@ -10,9 +10,9 @@ authors:
     given-names: "Gabriel"
   - family-names: "Vasilev"
     given-names: "Ivaylo"
-version: 1.0.0
-date-released: 2026-07-30
-doi: "10.5281/zenodo.21711829"
+version: 2.0.0
+date-released: 2026-12-16
+doi: "10.5281/zenodo.21711828"
 repository-code: "https://github.com/AstrumDrive/rectified-momentum-channels"
 license: MIT
 keywords:
@@ -22,17 +22,4 @@ keywords:
   - interfacial hydrodynamics
   - numerical reproducibility
 abstract: >-
-  Reduced phase-field, Brinkman-flow, stochastic spinodal, and chiral-pattern
-  calculations supporting the manuscript "Covariance-Driven Momentum
-  Rectification at Liquid-Vapor Interfaces Near Wetting Transitions."
-preferred-citation:
-  type: article
-  title: "Covariance-Driven Momentum Rectification at Liquid-Vapor Interfaces Near Wetting Transitions"
-  authors:
-    - family-names: "Bolívar"
-      given-names: "Nelson"
-    - family-names: "Abellán"
-      given-names: "Gabriel"
-    - family-names: "Vasilev"
-      given-names: "Ivaylo"
-  year: 2026
+  Stationary film profiles, stability, wetting transport, thermocapillary benchmarks and two-layer mobility for pentane on water. Includes the numerical fields and generators for eight figures and three schematics.

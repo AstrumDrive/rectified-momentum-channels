@@ -1,0 +1,112 @@
+{
+  "thermocapillary_finest": [
+    {
+      "L": 0.1,
+      "S": 0.15,
+      "N": 5120,
+      "U": -0.06963019953687684,
+      "overlap": -0.0696301995368824,
+      "mean_only_overlap": -0.0007216414752013923,
+      "net_marangoni_integral": 0.004767673177539589,
+      "mean_aux_response": 0.15136135559816277,
+      "DtN_residuals": [
+        1.9419760858284975e-11,
+        1.8180044987309956e-11,
+        1.7802163129472213e-11
+      ],
+      "reciprocity_residual": 5.564992910933597e-15,
+      "wall_temperature_error": 0.0,
+      "insulating_heat_residual": 1.635811192982149e-08,
+      "rho": 0.1020430310293017,
+      "r": 0.17710821027036192,
+      "exact_speed": -0.06964104459850083,
+      "analytic_overlap": -0.06964104459850058,
+      "absolute_error": 1.0845061623993013e-05,
+      "relative_error": -0.00015572801480100826
+    },
+    {
+      "L": 0.1,
+      "S": 0.4,
+      "N": 5120,
+      "U": -2.2204460492503132e-17,
+      "overlap": -4.4408920985006264e-17,
+      "mean_only_overlap": -4.1526620234660585e-17,
+      "net_marangoni_integral": 3.552713678800501e-16,
+      "mean_aux_response": 0.11688704463423344,
+      "DtN_residuals": [
+        1.763561306722403e-11,
+        1.6428708538626594e-11,
+        1.9167103489758058e-11
+      ],
+      "reciprocity_residual": 2.2204460492503132e-17,
+      "wall_temperature_error": 0.0,
+      "insulating_heat_residual": 1.6313606110429647e-08,
+      "rho": 0.14283651983628046,
+      "r": 0.37793719033230966,
+      "exact_speed": 0.0,
+      "analytic_overlap": -0.0,
+      "absolute_error": 2.2204460492503132e-17,
+      "relative_error": null
+    },
+    {
+      "L": 0.1,
+      "S": 0.65,
+      "N": 5120,
+      "U": 0.06963019953687669,
+      "overlap": 0.06963019953688236,
+      "mean_only_overlap": 0.0007216414752013122,
+      "net_marangoni_integral": -0.0047676731775390556,
+      "mean_aux_response": 0.15136135559816288,
+      "DtN_residuals": [
+        1.9420598314583623e-11,
+        1.817450772221298e-11,
+        1.782810131706068e-11
+      ],
+      "reciprocity_residual": 5.676015213396113e-15,
+      "wall_temperature_error": 0.0,
+      "insulating_heat_residual": 1.635785171870603e-08,
+      "rho": 0.10204303102930175,
+      "r": 0.5761620586280525,
+      "exact_speed": 0.06964104459850082,
+      "analytic_overlap": 0.06964104459850055,
+      "absolute_error": 1.0845061624131791e-05,
+      "relative_error": -0.00015572801480300105
+    }
+  ],
+  "thermocapillary_negative_controls": [
+    {
+      "S": 0.15,
+      "sign_rejected": true,
+      "factor_two_rejected": true,
+      "homogenized_response_rejected": true
+    },
+    {
+      "S": 0.65,
+      "sign_rejected": true,
+      "factor_two_rejected": true,
+      "homogenized_response_rejected": true
+    }
+  ],
+  "wall_response_max_finest_relative_error": 0.0017121401931455276,
+  "wall_amplitude_halving_max_relative_change": 5.16991301657832e-07,
+  "scope": "Height susceptibility and liquid-weighted velocity are assessed as distinct observables; no device calibration or nonlinear stability claim.",
+  "source_hashes_verified": {
+    "direct_solver.py": "7a49ec2a29b85a581646dcdd0b6a7d45af9fef9e6a5286ff780db0963c18b086",
+    "independent_response.py": "24239f8434511188ce56e30595ce93e6f3e1d7958690ab2a75643597541f25f1",
+    "wetting_transport.py": "0589e6aba94ad97ed22583b07e351fa9d2747ce7c117af29197520c8f17c25dc"
+  },
+  "wall_affinity_comparison": {
+    "8.0": {
+      "coefficient_ratio": 1.2166479422685732,
+      "U_ratio": 0.09097029841138342
+    },
+    "16.0": {
+      "coefficient_ratio": 1.962021479788665,
+      "U_ratio": 0.14665648449631197
+    },
+    "32.0": {
+      "coefficient_ratio": 3.4504993220431297,
+      "U_ratio": 0.25769828352198926
+    }
+  }
+}

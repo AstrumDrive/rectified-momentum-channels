@@ -1,6 +1,6 @@
 {
-  "title": "Numerical Code for Rectified Momentum Channels",
-  "description": "Reduced numerical calculations supporting the manuscript Covariance-Driven Momentum Rectification at Liquid-Vapor Interfaces Near Wetting Transitions.",
+  "title": "Interfacial Rectification Near Wetting Transitions: Numerical Code and Data",
+  "description": "Stationary film profiles, stability, wetting transport, thermocapillary benchmarks and two-layer mobility for pentane on water. Includes the numerical fields and generators for eight figures and three schematics.",
   "upload_type": "software",
   "access_right": "open",
   "license": "MIT",
@@ -24,5 +24,6 @@
     "nonequilibrium transport",
     "interfacial hydrodynamics",
     "numerical reproducibility"
-  ]
+  ],
+  "version": "2.0.0"
 }

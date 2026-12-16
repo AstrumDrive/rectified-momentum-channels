@@ -1,0 +1,10 @@
+{
+  "BenchmarkExactSpeed": "-0.06964104",
+  "BenchmarkMeasuredSpeed": "-0.06963020",
+  "BenchmarkRelativeError": "0.0156",
+  "WettingMaxError": "0.171",
+  "AmplitudeHalvingChange": "5.2e-07",
+  "WettingGainShort": "1.22",
+  "WettingGainMiddle": "1.96",
+  "WettingGainLong": "3.45"
+}
